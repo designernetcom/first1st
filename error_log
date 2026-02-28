@@ -1,0 +1,3 @@
+[22-Feb-2026 02:43:52 America/Boise] PHP Warning:  Undefined array key "captcha" in /home2/firstjum/public_html/contact_valid3.php on line 7
+[23-Feb-2026 22:28:06 America/Boise] PHP Warning:  Undefined array key "captcha" in /home2/firstjum/public_html/contact_valid.php on line 7
+[26-Feb-2026 00:02:27 America/Boise] PHP Warning:  Undefined variable $subject in /home2/firstjum/public_html/contact_valid.php on line 66

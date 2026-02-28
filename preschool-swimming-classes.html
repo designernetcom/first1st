@@ -7,7 +7,7 @@
   <title></title>
 
   <!--=====FAB ICON=======-->
-  <link rel="shortcut icon" href="" type="image/x-icon">
+  <link rel="shortcut icon" href="assets/img/logo/first jum1.png" type="image/x-icon">
   <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
@@ -126,11 +126,12 @@ href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-s
                     <ul class="small-menu">
                       <li><a href="our-prices.html">Flexi Coaching Plans</a></li>
                           <li><a href="summer-coaching-plan.html">Summer Coaching Plan</a></li>
-                          <li><a href="membership-plan.html">Swim Only</a></li>
+                          <li><a href="membership-plan.html">Swim Only Plan</a></li>
                           <li><a href="time-table-for-classes.html">Time Table for Classes</a></li>
                           <li><a href="pool-specification.html">Pool Specification</a></li>
                     </ul>
                   </li>
+                  <li><a href="https://www.google.com/search?newwindow=1&sca_esv=c64924e04d081bdf&rlz=1C1RXQR_enIN1063IN1063&sxsrf=ANbL-n6lDKCOvpPZYPFSibvVzz0fjAii5A:1768563266163&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOexDMHglZB_Wq4_s9XAjbncTHOdMOVdRD2-J6W6l4YYOj6FKJ5Vd2jwt3SDoLrFhPXmeY8Qh2g70ywxm1631yZeqTlRlMythL6qjTt7CmGIKzxD7kQ%3D%3D&q=First+Jump+Swimming+Academy+Reviews&sa=X&ved=2ahUKEwjHgPjJ-4-SAxWXa_UHHcwvGl8Q0bkNegQIKhAH&biw=1536&bih=695&dpr=1.25&aic=0#lrd=0x3bc2b7ca48fd8a97:0xddd583a72b1065b9,1,,,,">Member Testimony</a></li>
                       
 
                       <!-- <li class="menu-small"><a href="#">Single project<i class="fa-solid fa-angle-right"></i></a>
@@ -189,6 +190,39 @@ href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-s
   <!--=====HEADER END =======-->
 <!--=====HEADER END =======-->
 
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const sidebar = document.querySelector(".mobile-sidebar");
+    const closeBtn = document.querySelector(".menu-close");
+
+    // 🔥 CHANGE THIS to your REAL open button class
+    const openBtn = document.querySelector(".fa-bars"); 
+
+    const socialIcons = document.querySelector(".social-sticky");
+
+    // Make sure icons are visible on page load
+    socialIcons.style.display = "";
+
+    // OPEN SIDEBAR
+    if (openBtn) {
+        openBtn.addEventListener("click", function () {
+            sidebar.classList.add("active");
+            socialIcons.style.display = "none";   // hide icons
+        });
+    }
+
+    // CLOSE SIDEBAR
+    if (closeBtn) {
+        closeBtn.addEventListener("click", function () {
+            sidebar.classList.remove("active");
+            socialIcons.style.display = "";  // show icons again
+        });
+    }
+
+});
+</script>
+
 <!--===== MOBILE HEADER STARTS =======-->
   <div class="mobile-header mobile-haeder2 d-block d-lg-none">
     <div class="container-fluid">
@@ -205,7 +239,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-s
     </div>
   </div>
 
-  <div class="mobile-sidebar mobile-sidebar2">
+  <div class="mobile-sidebar mobile-sidebar2 active">
     <div class="logosicon-area">
       <div class="logos">
         <img src="assets/img/logo/first jum1.png" alt="">
@@ -255,12 +289,13 @@ href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-s
               <ul class="small-menu">
                           <li><a href="our-prices.html">Flexi Coaching Plans</a></li>
                           <li><a href="summer-coaching-plan.html">Summer Coaching Plan</a></li>
-                          <li><a href="membership-plan.html">Swim Only</a></li>
+                          <li><a href="membership-plan.html">Swim Only Plan</a></li>
                           <li><a href="time-table-for-classes.html">Time Table for Classes</a></li>
                           <li><a href="pool-specification.html">Pool Specification</a></li>
 
               </ul>
         </li>
+        <li><a href="https://www.google.com/search?newwindow=1&sca_esv=c64924e04d081bdf&rlz=1C1RXQR_enIN1063IN1063&sxsrf=ANbL-n6lDKCOvpPZYPFSibvVzz0fjAii5A:1768563266163&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOexDMHglZB_Wq4_s9XAjbncTHOdMOVdRD2-J6W6l4YYOj6FKJ5Vd2jwt3SDoLrFhPXmeY8Qh2g70ywxm1631yZeqTlRlMythL6qjTt7CmGIKzxD7kQ%3D%3D&q=First+Jump+Swimming+Academy+Reviews&sa=X&ved=2ahUKEwjHgPjJ-4-SAxWXa_UHHcwvGl8Q0bkNegQIKhAH&biw=1536&bih=695&dpr=1.25&aic=0#lrd=0x3bc2b7ca48fd8a97:0xddd583a72b1065b9,1,,,,">Member Testimony</a></li>
                       
 
                       <!-- <li class="menu-small"><a href="#">Single project<i class="fa-solid fa-angle-right"></i></a>
@@ -861,44 +896,43 @@ Young Adult Program</a></li>
 
 
 <!-- Sticky Social Icons -->
-<div class="social-sticky">
-  <a href="https://x.com/firstjumpsa" target="_blank" class="whatsapp">
-    <i class="fab fa-twitter"></i>
-  </a>
-  <a href="https://www.linkedin.com/in/first-jump-swimming-academy-8830091b2/" target="_blank" class="linkedin">
-    <i class="fab fa-linkedin-in"></i>
-  </a>
-  <a href="https://www.facebook.com/firstjumpswimmingacademy" target="_blank" class="facebook">
-    <i class="fab fa-facebook-f"></i>
-  </a>
-  <a href="https://www.instagram.com/first_jump_swimmingacademy/" target="_blank" class="instagram">
-    <i class="fab fa-instagram"></i>
-  </a>
+    <div class="social-sticky">
+      <a href="https://x.com/firstjumpsa" target="_blank" class="whatsapp">
+        <i class="fab fa-x-twitter"></i>
+      </a>
 
-  <a href="https://www.youtube.com/@FirstJumpSwimmingAcademy" target="_blank" class="youtube">
-  <i class="fab fa-youtube"></i>
-</a>
+      <a
+        href="https://www.linkedin.com/in/first-jump-swimming-academy-8830091b2/"
+        target="_blank"
+        class="linkedin"
+      >
+        <i class="fab fa-linkedin-in"></i>
+      </a>
 
-<div class="main-side">
-  <div class="iconWrap" id="messageIcon">
-    <i class="fa-solid fa-message"></i>
-  </div>
+      <a
+        href="https://www.facebook.com/firstjumpswimmingacademy"
+        target="_blank"
+        class="facebook"
+      >
+        <i class="fab fa-facebook-f"></i>
+      </a>
 
-  <!-- Inquiry Form -->
-  <div class="inquiry-form" id="inquiryForm">
-    <h4>Send Inquiry</h4>
-    <form>
-      <input type="text" placeholder="Your Name" required>
-      <input type="tel" placeholder="Phone Number">
-      <textarea placeholder="Your Message" rows="3" required></textarea>
-      <button type="submit">Send Message</button>
-    </form>
-  </div>
-</div>
+      <a
+        href="https://www.instagram.com/first_jump_swimmingacademy/"
+        target="_blank"
+        class="instagram"
+      >
+        <i class="fab fa-instagram"></i>
+      </a>
 
-
-
-</div>
+      <a
+        href="https://www.youtube.com/@FirstJumpSwimmingAcademy"
+        target="_blank"
+        class="youtube"
+      >
+        <i class="fab fa-youtube"></i>
+      </a>
+    </div>
 
 <!-- Font Awesome CDN -->
 <link
@@ -909,24 +943,120 @@ Young Adult Program</a></li>
   <!-- social icons end  -->
 
 
-<script>
-  const icon = document.getElementById("messageIcon");
-  const form = document.getElementById("inquiryForm");
-
-  icon.addEventListener("click", () => {
-    form.classList.toggle("active");
-  });
-</script>
 
 
 
-<!-- Sticky Download Brochure Button -->
-<div class="sticky-brochure">
-  <a href="" download>
+
+
+<!-- Sticky Buttons -->
+<div class="sticky-buttons">
+  
+  <!-- Download Brochure -->
+  <a href="Fee_Structure_2026_V5.pdf" download class="sticky-btn brochure-btn">
     <span class="icon">📄</span>
     <span class="text">Download Brochure</span>
   </a>
+
+  <!-- Request Call Back -->
+  <button class="sticky-btn callback-btn" onclick="openForm()">
+    <span class="icon call">📞</span>
+    <span class="text">Request Call Back</span>
+  </button>
+
 </div>
+
+
+
+<!-- Inquiry Form Popup -->
+<div id="callbackForm" class="popup-overlay" onclick="outsideClick(event)">
+  
+  <div class="popup-form">
+    <span class="close-btn" onclick="closeForm()">×</span>
+    <h3>Request a Call Back</h3>
+
+<form id="contact-form">
+
+  <input type="text" name="name" placeholder="Your Name" required><br><br>
+  
+  <input type="tel" name="phone" placeholder="Mobile Number" required><br><br>
+  
+  <textarea name="message" placeholder="Your Message" required></textarea><br><br>
+
+  <div id="captcha-question"></div><br>
+
+  <input type="number" name="captcha_answer" placeholder="Enter Answer" required><br><br>
+
+  <button type="submit">Send Message</button>
+
+</form>
+
+<div id="response-message"></div>
+
+
+
+  </div>
+
+</div>
+
+
+
+<script>
+
+// Load captcha on page load
+window.onload = loadCaptcha;
+
+function loadCaptcha() {
+    fetch("generate_captcha.php")
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById("captcha-question").innerHTML = data;
+        });
+}
+
+// Submit form using AJAX
+document.getElementById("contact-form").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let formData = new FormData(this);
+
+    fetch("contact_valid.php", {
+        method: "POST",
+        body: formData
+    })
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById("response-message").innerHTML = data;
+        loadCaptcha(); // refresh captcha
+        this.reset();
+    });
+});
+
+</script>
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+
+
+<script>
+function openForm() {
+  document.getElementById("callbackForm").style.display = "flex";
+}
+
+function closeForm() {
+  document.getElementById("callbackForm").style.display = "none";
+}
+
+/* Close when clicking outside form */
+function outsideClick(event) {
+  const form = document.querySelector(".popup-form");
+  if (!form.contains(event.target)) {
+    closeForm();
+  }
+}
+</script>
 
 
 
